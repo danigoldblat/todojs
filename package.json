@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "analiza-sync": "^1.0.1",
+    "nanoid": "^5.1.6",
+    "nanoid-dictionary": "^5.0.0"
+  },
+  "name": "todojs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "DB.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
